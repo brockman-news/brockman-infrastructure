@@ -343,11 +343,11 @@
     "rss-bridge": {
       "flake": false,
       "locked": {
-        "lastModified": 1796650751,
-        "narHash": "sha256-45TW97EJT2/YgU2ZfR1UNyNFwMw88qy64zWZbTRwAGY=",
+        "lastModified": 1796991835,
+        "narHash": "sha256-GD0to9Y/TD4Fc/O5GDmaRkozDE6lMriD3ImDvmotKEw=",
         "owner": "RSS-Bridge",
         "repo": "rss-bridge",
-        "rev": "0863355ba440953bdd9d975edaf720e399cec42d",
+        "rev": "28f27744a11327204d6ba1ae221ff0212fe95a8e",
         "type": "github"
       },
       "original": {
