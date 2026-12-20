@@ -314,11 +314,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797455030,
-        "narHash": "sha256-Hfj9Ae0p9fi2b+O5NY3ohlPrzF4oZhR4WtuWeVP8AvY=",
+        "lastModified": 1797616968,
+        "narHash": "sha256-pv6XUMHcBT2kuCpkmNAsArwMfWVDijc7woXOC/LqjFI=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "5d67bbb77f884d1241d78cc7037efa20762c5294",
+        "rev": "048a61b1bf7f1d58f3103da0f7f4b2da8e5c261c",
         "type": "github"
       },
       "original": {
@@ -343,11 +343,11 @@
     "rss-bridge": {
       "flake": false,
       "locked": {
-        "lastModified": 1797603697,
-        "narHash": "sha256-DEIoQ80ra0gHiw74z/KQw56kNd8IrbRb3jqCpzi2JIs=",
+        "lastModified": 1797714351,
+        "narHash": "sha256-IWUE73LFHVZ0dcoXputnsLSmM9wlHbvrNuwqYhqpRqU=",
         "owner": "RSS-Bridge",
         "repo": "rss-bridge",
-        "rev": "91981a6364b9e5c619ddfdaef89bd536935f032c",
+        "rev": "996f95b0e3538fa02123b27d1caeda4cceab7596",
         "type": "github"
       },
       "original": {
