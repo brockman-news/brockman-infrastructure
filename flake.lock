@@ -100,11 +100,11 @@
         "treefmt-nix": "treefmt-nix_2"
       },
       "locked": {
-        "lastModified": 1797504729,
-        "narHash": "sha256-rAc9OJ7QkID6g0U9ElSZQGYsBpOeVJ/+Rl1khOiSE0E=",
+        "lastModified": 1797780631,
+        "narHash": "sha256-4cr1aI5Pja/NJFR1S+Uyqe+EyZ7c5Yx5yphJxz9pw2g=",
         "ref": "refs/heads/main",
-        "rev": "0bf280e547a088c45075b44a7ccf9d35588e5d5e",
-        "revCount": 15494,
+        "rev": "aff80a55383f47806a02e7128494734c0400d411",
+        "revCount": 15496,
         "type": "git",
         "url": "https://git.clan.lol/clan/clan-core"
       },
@@ -343,11 +343,11 @@
     "rss-bridge": {
       "flake": false,
       "locked": {
-        "lastModified": 1797714351,
-        "narHash": "sha256-IWUE73LFHVZ0dcoXputnsLSmM9wlHbvrNuwqYhqpRqU=",
+        "lastModified": 1797816431,
+        "narHash": "sha256-Ez7Hxu+04ie8nXL9IgnuIDotCm4GUg0LqIWw/qKRvjc=",
         "owner": "RSS-Bridge",
         "repo": "rss-bridge",
-        "rev": "996f95b0e3538fa02123b27d1caeda4cceab7596",
+        "rev": "7c7c64b05f2cb7abebc87a3260bc9a426aa7affe",
         "type": "github"
       },
       "original": {
@@ -364,11 +364,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796436265,
-        "narHash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=",
+        "lastModified": 1796704025,
+        "narHash": "sha256-aE8NIdGrZ/b9c6htSyYU7kl9tEXyLayCduCYMewX1Yw=",
         "owner": "Mic92",
         "repo": "sops-nix",
-        "rev": "c60841d57ffe90c58b845298e873b63cca15afdd",
+        "rev": "031cadb3ecf121a36c6808fd920bc7475e4215e7",
         "type": "github"
       },
       "original": {
