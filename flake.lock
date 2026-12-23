@@ -100,11 +100,11 @@
         "treefmt-nix": "treefmt-nix_2"
       },
       "locked": {
-        "lastModified": 1797884540,
-        "narHash": "sha256-kwTGwKlHjjZ7tJsaLD7Tyc8+wTDEfEqNFW86qfPygQU=",
+        "lastModified": 1797985664,
+        "narHash": "sha256-LFHZUPPwRnG9pfg8FCOFETQ+3kbT4irjJiC4BXCYXPE=",
         "ref": "refs/heads/main",
-        "rev": "d31eeee35fb0b08f9667c1738c1217e1ba520f8d",
-        "revCount": 15527,
+        "rev": "e5882e4e9469a168f7bf75fdc1e580382fc730d5",
+        "revCount": 15531,
         "type": "git",
         "url": "https://git.clan.lol/clan/clan-core"
       },
@@ -129,11 +129,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796378786,
-        "narHash": "sha256-ZHFn5DEU0tUk179U48q65g/W1W3cqv+DGm0kZTfC9mw=",
-        "rev": "f438a4859bf49995c3d0b5f2abf88c3af30b7a3c",
+        "lastModified": 1797973916,
+        "narHash": "sha256-QCwgs1BpWboZsApFBE2+qUUVSiPx5MmqLaIfa2AFP5A=",
+        "rev": "4b8fb110d2bdc800f5e28ab4a28269f32c7162aa",
         "type": "tarball",
-        "url": "https://git.clan.lol/api/v1/repos/clan/data-mesher/archive/f438a4859bf49995c3d0b5f2abf88c3af30b7a3c.tar.gz"
+        "url": "https://git.clan.lol/api/v1/repos/clan/data-mesher/archive/4b8fb110d2bdc800f5e28ab4a28269f32c7162aa.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -148,11 +148,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797831594,
-        "narHash": "sha256-g3pRPnE1Tp53eoaaEpDQSryDX2CSKh25rW2f+Hz+l78=",
+        "lastModified": 1797949780,
+        "narHash": "sha256-XwF3dhY89Ztg4EbR8qpMmMKSh+DkQxdv7xvbB/QtM/w=",
         "owner": "nix-community",
         "repo": "disko",
-        "rev": "3e14a26897708a94c42a5ffdf1a5b5b20a46138f",
+        "rev": "2e99380b326b8007a24c3ab27551a9de8c652e1c",
         "type": "github"
       },
       "original": {
@@ -314,11 +314,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797783218,
-        "narHash": "sha256-H5FnbjfEJTvkQucHt5CnEaFY4FJnNf8LvGdkVTjKRNI=",
+        "lastModified": 1797892221,
+        "narHash": "sha256-prwHy0C0QfNuCFloU3kYw4FWSNToAoMHHJ2wrAoMJSw=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "9412c2842aee838d1bcee360844529da829c1c21",
+        "rev": "d2459b10f99a84d4807eb2be29a0bb2ff2330323",
         "type": "github"
       },
       "original": {
@@ -343,11 +343,11 @@
     "rss-bridge": {
       "flake": false,
       "locked": {
-        "lastModified": 1797855881,
-        "narHash": "sha256-1WLZFIAPTSfD6WyLHW6Os0aIWud7PrN+Ho+u3036X5M=",
+        "lastModified": 1797988397,
+        "narHash": "sha256-MUJFYJhc7SlsxTrNcv5ZQYG42oQuu9WPMMVnPJXbP3k=",
         "owner": "RSS-Bridge",
         "repo": "rss-bridge",
-        "rev": "a88a7f5effeff890c7c8a753f3ed7ffe2251de71",
+        "rev": "3a9eb4358695a9f6ce743f2cb4e59e4dec039879",
         "type": "github"
       },
       "original": {
