@@ -100,11 +100,11 @@
         "treefmt-nix": "treefmt-nix_2"
       },
       "locked": {
-        "lastModified": 1798125998,
-        "narHash": "sha256-eIOsc+7EsT4NMwVpKyJ/M06jZ4uZn3K7xsaGDsxhVsA=",
+        "lastModified": 1798212202,
+        "narHash": "sha256-ThO31mEr0aMs82W8sNQytLlSIECyBPAv2gPpV7J90Gc=",
         "ref": "refs/heads/main",
-        "rev": "c81a45211575447cb703923d2a7baebd528833e7",
-        "revCount": 15539,
+        "rev": "7f370d1e986525a9d9e6ebf3c02a5e26a85fe65b",
+        "revCount": 15541,
         "type": "git",
         "url": "https://git.clan.lol/clan/clan-core"
       },
@@ -129,11 +129,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798017113,
-        "narHash": "sha256-hngcWlVe5ZsI7s/ZlBYckcX9Geg89+nl972k6vRusgA=",
-        "rev": "1b1dc8c4ca25db9ddcbfb36f4b3a7488ce7d7e10",
+        "lastModified": 1798193485,
+        "narHash": "sha256-3UEIoxkjmZ+YAXF76Ttby31WPet+eIQ4GwlcmW9nr6Y=",
+        "rev": "3a8bad7a6a14fce93cc23ff1d20b558e5a6755a7",
         "type": "tarball",
-        "url": "https://git.clan.lol/api/v1/repos/clan/data-mesher/archive/1b1dc8c4ca25db9ddcbfb36f4b3a7488ce7d7e10.tar.gz"
+        "url": "https://git.clan.lol/api/v1/repos/clan/data-mesher/archive/3a8bad7a6a14fce93cc23ff1d20b558e5a6755a7.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -314,11 +314,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797892221,
-        "narHash": "sha256-prwHy0C0QfNuCFloU3kYw4FWSNToAoMHHJ2wrAoMJSw=",
+        "lastModified": 1798067562,
+        "narHash": "sha256-A6OQcR0uixYqRPYj4NhukmyBaryzfQWWkq9LRHEUMyI=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "d2459b10f99a84d4807eb2be29a0bb2ff2330323",
+        "rev": "90465a9eff07498f9617c2a97f2a048a421ea0e7",
         "type": "github"
       },
       "original": {
@@ -343,11 +343,11 @@
     "rss-bridge": {
       "flake": false,
       "locked": {
-        "lastModified": 1798070739,
-        "narHash": "sha256-aiako1PMHGjrbINZZK/+isof3aVkLMf9cD5wcjdl1fw=",
+        "lastModified": 1798191749,
+        "narHash": "sha256-1X6ap1rhiJc/YlZEOWP3dCU+MOgZcd9Qw7NyJeUE+Zo=",
         "owner": "RSS-Bridge",
         "repo": "rss-bridge",
-        "rev": "a4b9b61d4b21e7fd79887cb4ec8fbe851f7d81cc",
+        "rev": "8ab9d8b2d7feb30dbd5cd0266735ba25defa74ec",
         "type": "github"
       },
       "original": {
