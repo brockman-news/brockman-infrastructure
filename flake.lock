@@ -100,11 +100,11 @@
         "treefmt-nix": "treefmt-nix_2"
       },
       "locked": {
-        "lastModified": 1798212202,
-        "narHash": "sha256-ThO31mEr0aMs82W8sNQytLlSIECyBPAv2gPpV7J90Gc=",
+        "lastModified": 1798292308,
+        "narHash": "sha256-2Pbs+8ImxliBHRdZRrTcQzQEnGtFB6HoeF9jGAE35w8=",
         "ref": "refs/heads/main",
-        "rev": "7f370d1e986525a9d9e6ebf3c02a5e26a85fe65b",
-        "revCount": 15541,
+        "rev": "ae8efcfb81b163354660d393bb5cbd3496af46d9",
+        "revCount": 15546,
         "type": "git",
         "url": "https://git.clan.lol/clan/clan-core"
       },
@@ -343,11 +343,11 @@
     "rss-bridge": {
       "flake": false,
       "locked": {
-        "lastModified": 1798191749,
-        "narHash": "sha256-1X6ap1rhiJc/YlZEOWP3dCU+MOgZcd9Qw7NyJeUE+Zo=",
+        "lastModified": 1798326060,
+        "narHash": "sha256-p69gQXra6DD5XPUE8b0crk8mLth6zI26VbQAgT99MlI=",
         "owner": "RSS-Bridge",
         "repo": "rss-bridge",
-        "rev": "8ab9d8b2d7feb30dbd5cd0266735ba25defa74ec",
+        "rev": "2942844a42bfdf0fb388cb8630555ac434d78cec",
         "type": "github"
       },
       "original": {
